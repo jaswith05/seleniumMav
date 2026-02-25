@@ -1,0 +1,4 @@
+Username,Password,ExpectedResult
+standard_user,secret_sauce,success
+standard_user,wrong_pass,failure
+locked_out_user,secret_sauce,failure
